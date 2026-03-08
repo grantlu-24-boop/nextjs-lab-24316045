@@ -14,6 +14,17 @@ pnpm dev
 bun dev
 ```
 
+## Components
+
+This are brief descriptions of each of the components built:
+```
+The navbar or navigation bar is the strip up top the website containing home, posts, shop, cart, and the websites name, used to access the pages
+There is a welcome message in the home screen as well as some pseudo user intros and a counter.
+The posts page was created to display posts, currently just filled with placeholders,
+The shop page has 3 items for any user to "purchase" and it will be added to the cart.
+
+```
+
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
